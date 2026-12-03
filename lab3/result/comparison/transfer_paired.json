@@ -1,0 +1,6 @@
+{
+  "random_errors_corrected_by_pretraining": 634,
+  "new_errors_with_pretraining": 132,
+  "both_correct": 8985,
+  "both_wrong": 249
+}

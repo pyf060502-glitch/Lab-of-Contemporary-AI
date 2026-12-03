@@ -1,0 +1,42 @@
+{
+  "selection": "fixed report figure 8 cases: one corrected, one persistent and two new errors",
+  "target": "true class",
+  "feature_resolution": [
+    4,
+    4
+  ],
+  "samples": [
+    {
+      "sample_index": 245,
+      "status": "corrected",
+      "true_label": 3,
+      "A_prediction": 2,
+      "B_prediction": 3,
+      "C_prediction": 6
+    },
+    {
+      "sample_index": 78,
+      "status": "persistent",
+      "true_label": 3,
+      "A_prediction": 5,
+      "B_prediction": 5,
+      "C_prediction": 5
+    },
+    {
+      "sample_index": 224,
+      "status": "new",
+      "true_label": 3,
+      "A_prediction": 3,
+      "B_prediction": 5,
+      "C_prediction": 3
+    },
+    {
+      "sample_index": 312,
+      "status": "new",
+      "true_label": 8,
+      "A_prediction": 8,
+      "B_prediction": 0,
+      "C_prediction": 0
+    }
+  ]
+}

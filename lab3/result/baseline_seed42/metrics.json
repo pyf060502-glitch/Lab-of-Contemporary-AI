@@ -1,0 +1,21 @@
+{
+  "best_epoch": 30,
+  "best_val_acc": 0.8742,
+  "test_correct": 8639,
+  "test_total": 10000,
+  "test_accuracy": 0.8639,
+  "classes": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "model": "baseline",
+  "device": "cuda"
+}

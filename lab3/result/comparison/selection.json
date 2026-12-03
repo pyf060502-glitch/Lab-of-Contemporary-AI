@@ -1,0 +1,5 @@
+{
+  "criterion": "highest validation accuracy; ties retain A/B/C order",
+  "best_group": "B",
+  "experiment": "baseline_cosine_seed42"
+}

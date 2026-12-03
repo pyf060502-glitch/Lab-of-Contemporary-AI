@@ -1,0 +1,11 @@
+class_id,class_name,total,correct,accuracy
+0,airplane,1000,964,0.964
+1,automobile,1000,979,0.979
+2,bird,1000,946,0.946
+3,cat,1000,895,0.895
+4,deer,1000,979,0.979
+5,dog,1000,946,0.946
+6,frog,1000,980,0.98
+7,horse,1000,973,0.973
+8,ship,1000,982,0.982
+9,truck,1000,975,0.975

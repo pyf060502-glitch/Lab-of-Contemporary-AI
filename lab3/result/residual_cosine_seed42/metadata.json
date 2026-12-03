@@ -1,0 +1,30 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "python": "3.13.16",
+  "torch": "2.15.0+cu132",
+  "torchvision": "0.29.2+cu132",
+  "cuda": "13.2",
+  "precision": "float32",
+  "tf32": false,
+  "parameters": 299530,
+  "training_seconds": 436.8193816999992,
+  "peak_memory_mib": 350.1044921875,
+  "split_sha256": "03a319b924ad793454248f089290c61aefa12a1c8f22d9c41170a76d875e7e30",
+  "config": {
+    "seed": 42,
+    "model": "residual",
+    "scheduler": "cosine",
+    "eta_min": 1e-06,
+    "batch_size": 128,
+    "epochs": 30,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "num_workers": 0,
+    "device": "cuda",
+    "data_dir": "data",
+    "result_dir": "result/residual_cosine_seed42",
+    "checkpoint_dir": "checkpoints/residual_cosine_seed42"
+  }
+}

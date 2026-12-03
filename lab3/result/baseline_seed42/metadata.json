@@ -1,0 +1,29 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "python": "3.13.16",
+  "torch": "2.15.0+cu132",
+  "torchvision": "0.29.2+cu132",
+  "cuda": "13.2",
+  "precision": "float32",
+  "tf32": false,
+  "parameters": 289194,
+  "training_seconds": 434.46012220000557,
+  "peak_memory_mib": 349.94091796875,
+  "split_sha256": "03a319b924ad793454248f089290c61aefa12a1c8f22d9c41170a76d875e7e30",
+  "config": {
+    "seed": 42,
+    "model": "baseline",
+    "scheduler": "none",
+    "batch_size": 128,
+    "epochs": 30,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "num_workers": 0,
+    "device": "cuda",
+    "data_dir": "data",
+    "result_dir": "result/baseline_seed42",
+    "checkpoint_dir": "checkpoints/baseline_seed42"
+  }
+}

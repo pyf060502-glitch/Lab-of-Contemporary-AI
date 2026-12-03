@@ -1,0 +1,22 @@
+name: ai-lab3
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - pip
+  - numpy
+  - pandas
+  - scikit-learn
+  - pillow
+  - matplotlib
+  - seaborn
+  - pyyaml
+  - tqdm
+  - tensorboard
+  - jupyterlab
+  - ipykernel
+  - nbconvert
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu132
+      - torch==2.15.0+cu132
+      - torchvision==0.29.2+cu132

@@ -1,0 +1,4 @@
+group,experiment,model,scheduler,best_epoch,best_val_acc,test_accuracy,test_correct,parameters,training_seconds,peak_memory_mib,gpu,cat_to_dog,dog_to_cat
+A,baseline_seed42,baseline,none,30,0.8742,0.8639,8639,289194,434.46012220000557,349.94091796875,NVIDIA GeForce RTX 4060 Laptop GPU,100,104
+B,baseline_cosine_seed42,baseline,cosine,28,0.883,0.8708,8708,289194,416.6606280999986,349.94091796875,NVIDIA GeForce RTX 4060 Laptop GPU,128,105
+C,residual_cosine_seed42,residual,cosine,28,0.876,0.8748,8748,299530,436.8193816999992,350.1044921875,NVIDIA GeForce RTX 4060 Laptop GPU,110,95

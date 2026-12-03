@@ -1,0 +1,16 @@
+seed: 42
+model: resnet18
+scheduler: cosine
+eta_min: 1.0e-06
+batch_size: 32
+epochs: 30
+optimizer: AdamW
+learning_rate: 0.0001
+weight_decay: 0.0001
+num_workers: 0
+device: cuda
+data_dir: data
+result_dir: result/resnet18_random_seed42
+checkpoint_dir: checkpoints/resnet18_random_seed42
+pretrained: false
+preprocessing: imagenet

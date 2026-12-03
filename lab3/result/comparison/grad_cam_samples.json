@@ -1,0 +1,42 @@
+{
+  "selection": "two A errors for cat and dog, prioritizing errors corrected by the validation-selected model",
+  "target": "true class",
+  "feature_resolution": [
+    4,
+    4
+  ],
+  "samples": [
+    {
+      "sample_index": 143,
+      "target_class": 3,
+      "predictions": {
+        "A": 5,
+        "B": 3
+      }
+    },
+    {
+      "sample_index": 245,
+      "target_class": 3,
+      "predictions": {
+        "A": 2,
+        "B": 3
+      }
+    },
+    {
+      "sample_index": 42,
+      "target_class": 5,
+      "predictions": {
+        "A": 3,
+        "B": 5
+      }
+    },
+    {
+      "sample_index": 549,
+      "target_class": 5,
+      "predictions": {
+        "A": 8,
+        "B": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+seed: 42
+model: residual
+scheduler: cosine
+eta_min: 1.0e-06
+batch_size: 128
+epochs: 30
+optimizer: AdamW
+learning_rate: 0.001
+weight_decay: 0.0001
+num_workers: 0
+device: cuda
+data_dir: data
+result_dir: result/residual_cosine_seed42
+checkpoint_dir: checkpoints/residual_cosine_seed42
