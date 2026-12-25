@@ -1,0 +1,3 @@
+extends: ../tuning/transformer_label_smoothing.yaml
+experiment: transformer_label_smoothing_seed2026
+seed: 2026

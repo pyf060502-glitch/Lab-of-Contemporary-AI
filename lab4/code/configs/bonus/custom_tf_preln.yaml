@@ -1,0 +1,5 @@
+extends: custom_tf_classic.yaml
+experiment: custom_tf_preln_seed42
+model:
+  variant: preln
+  ff: 512

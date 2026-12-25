@@ -1,0 +1,4 @@
+extends: custom_tf_preln.yaml
+experiment: custom_tf_rope_seed42
+model:
+  variant: rope

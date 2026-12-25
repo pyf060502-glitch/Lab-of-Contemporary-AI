@@ -1,0 +1,11 @@
+name: ai-lab4
+channels:
+  - defaults
+dependencies:
+  - python=3.13.18
+  - pip
+  - jupyterlab
+  - ipykernel
+  - nbconvert
+  - pip:
+      - -r requirements.txt

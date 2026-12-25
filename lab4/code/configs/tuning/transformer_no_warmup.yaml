@@ -1,0 +1,4 @@
+extends: ../transformer.yaml
+experiment: transformer_no_warmup_seed42
+training:
+  warmup_epochs: 0

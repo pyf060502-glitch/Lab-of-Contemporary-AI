@@ -1,0 +1,5 @@
+extends: ../rnn.yaml
+experiment: rnn_no_tf_seed42
+training:
+  teacher_forcing_start: 0.0
+  teacher_forcing_end: 0.0

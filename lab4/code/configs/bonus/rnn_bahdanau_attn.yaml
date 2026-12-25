@@ -1,0 +1,5 @@
+extends: ../rnn_attention.yaml
+experiment: rnn_bahdanau_attn_seed42
+model:
+  attn_type: bahdanau
+  attention_dim: 174

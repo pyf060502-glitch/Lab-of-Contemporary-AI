@@ -1,0 +1,9 @@
+extends: rnn.yaml
+experiment: rnn_luong_attn_seed42
+model:
+  type: rnn_attention
+  dim: 256
+  hidden: 349
+  layers: 2
+  dropout: 0.3
+  attn_type: luong

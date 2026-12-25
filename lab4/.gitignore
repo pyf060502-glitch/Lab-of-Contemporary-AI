@@ -1,0 +1,24 @@
+﻿/data/
+/checkpoints/
+/result/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+/report/*.aux
+/report/*.log
+/report/*.out
+/report/*.synctex.gz
+*.zip
+
+# Local notebooks and runtime exports
+*.ipynb
+.ipynb_checkpoints/
+/colab_notebook/
+/colab_results/
+
+# Working notes and course materials
+/agent.md
+/found.md
+/实验报告模板.pdf
+/当代人工智能作业四.pdf

@@ -1,0 +1,5 @@
+extends: custom_tf_classic.yaml
+experiment: custom_tf_modern_seed42
+model:
+  variant: modern
+  ff: 344

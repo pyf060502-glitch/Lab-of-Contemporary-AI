@@ -1,0 +1,4 @@
+extends: ../rnn_attention.yaml
+experiment: rnn_fixed_seed42
+model:
+  attn_type: fixed

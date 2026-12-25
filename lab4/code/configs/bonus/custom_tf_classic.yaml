@@ -1,0 +1,13 @@
+extends: ../transformer.yaml
+experiment: custom_tf_classic_seed42
+parameter_peer: transformer.yaml
+model:
+  type: custom_transformer
+  variant: classic
+  dim: 256
+  heads: 8
+  layers: 3
+  ff: 512
+  dropout: 0.1
+training:
+  label_smoothing: 0.1

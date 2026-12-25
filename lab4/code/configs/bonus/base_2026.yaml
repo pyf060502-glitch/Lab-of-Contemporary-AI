@@ -1,0 +1,3 @@
+extends: ../transformer.yaml
+experiment: transformer_base_seed2026
+seed: 2026

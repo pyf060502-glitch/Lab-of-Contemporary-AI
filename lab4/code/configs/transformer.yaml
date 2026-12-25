@@ -1,0 +1,17 @@
+# Candidate baseline. Same embedding dimensions and output weight tying as RNN.
+extends: rnn.yaml
+experiment: transformer_base_seed42
+parameter_peer: rnn.yaml
+model:
+  type: transformer
+  dim: 256
+  heads: 8
+  layers: 3
+  ff: 512
+  dropout: 0.1
+training:
+  lr: 0.0005
+  betas: [0.9, 0.98]
+  warmup_epochs: 3
+  teacher_forcing_start: 1.0
+  teacher_forcing_end: 1.0
